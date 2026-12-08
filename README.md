@@ -7,23 +7,27 @@
  -Doubly Linked List(DLL)
  
  #Concepts Used
+ 
  -Pointers
  -Dynamic Memory Allocation
  -Doubly Linked List
  -Arithmetic Operations
 
  #Operations
+ 
  -Addition(+)
  -Subtraction(-)
  -Multiplication(*)
  -Division(/)
  
  #Compilation
+ 
  gcc *.c
 
 #Execution
+
 ./a.out 123 + 456
 
 #Output
--579
+579
 
