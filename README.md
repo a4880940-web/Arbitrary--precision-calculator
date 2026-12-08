@@ -1,13 +1,13 @@
 # Arbitrary--precision-calculator(APC)
 
-## Description
+# Description
  The Arbitrary Precision Calculator is a C project that performs airthmetic operations on large numbers beyond the limits of standard data types.
 
- ## Data Structures used
+ # Data Structures used
  
  -Doubly Linked List(DLL)
  
- ##Concepts Used
+ #Concepts Used
  
  -Pointers
  
@@ -17,7 +17,7 @@
  
  -Arithmetic Operations
 
- ##Operations
+ #Operations
  
  -Addition(+)
  
@@ -27,7 +27,7 @@
  
  -Division(/)
  
- ##Compilation
+ #Compilation
 gcc *.c
 
 ##Execution
