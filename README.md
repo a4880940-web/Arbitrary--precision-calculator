@@ -5,7 +5,7 @@
 
  ## Data Structures used
  -Doubly Linked List(DLL)
-
+ 
  ##Concepts Used
  -Pointers
  -Dynamic Memory Allocation
@@ -19,10 +19,10 @@
  -Division(/)
  
  ##Compilation
--gcc *.c
+gcc *.c
 
 ##Execution
--./a.out 123 + 456
+./a.out 123 + 456
 
 ##Output
 -579
